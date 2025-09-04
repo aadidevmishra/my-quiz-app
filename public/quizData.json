@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "correctAnswer": "Paris"
+  },
+  {
+    "id": 2,
+    "question": "Which hook is used to manage state in a functional component?",
+    "options": ["useEffect", "useState", "useContext", "useReducer"],
+    "correctAnswer": "useState"
+  },
+  {
+    "id": 3,
+    "question": "What does JSX stand for?",
+    "options": ["JavaScript XML", "Java Syntax Extension", "JSON Syntax Extension", "JavaScript XHR"],
+    "correctAnswer": "JavaScript XML"
+  },
+  {
+    "id": 4,
+    "question": "How do you pass data from a parent to a child component?",
+    "options": ["State", "Hooks", "Props", "Context API"],
+    "correctAnswer": "Props"
+  },
+  {
+    "id": 5,
+    "question": "Which lifecycle method is `useEffect` a replacement for?",
+    "options": ["componentDidMount", "componentDidUpdate", "componentWillUnmount", "All of the above"],
+    "correctAnswer": "All of the above"
+  }
+]
